@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Statistical Truth Analysis Engine – Methodology</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Google Fonts: Inter + Space Grotesk -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --primary: 234 179 8;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .title-font {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+    .stat-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .stat-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.12), 0 10px 10px -5px rgb(0 0 0 / 0.08);
+    }
+    .dark .stat-card:hover {
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.5), 0 10px 10px -5px rgb(0 0 0 / 0.4);
+    }
+    .example-box {
+      background-color: #f3f4f6;
+      border-left: 4px solid #eab308;
+      padding: 1rem;
+      margin-top: 1rem;
+      border-radius: 0.5rem;
+    }
+    .dark .example-box {
+      background-color: #27272a;
+      border-left-color: #eab308;
+    }
+  </style>
+</head>
+<body class="bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 min-h-screen">
+  <!-- METHODOLOGY SECTION – Document-style -->
+  <section id="methodology" class="max-w-screen-2xl mx-auto px-6 sm:px-8 py-16 md:py-20">
+    <div class="mb-12">
+      <div class="uppercase tracking-[3px] text-yellow-500 text-sm font-mono mb-3">ANALYSIS METHODOLOGY</div>
+      <h2 class="title-font text-4xl sm:text-5xl font-semibold tracking-tight">AI & Statistical News Evaluation Engine (ASEE))</h2>
+      <p class="text-zinc-600 dark:text-zinc-400 mt-4 max-w-3xl text-lg leading-relaxed">
+        This page explains how our system determines the reliability of news articles using a combination of advanced AI models and statistical analysis. The system examines the article’s structure, language, word choice, and formatting to assess its trustworthiness. The system uses advanced statistical and probabilistic techniques to analyze text patterns, emotional language, readability, structure, and other measurable characteristics — all compared against large datasets of known real and fake articles. The entire process is data-driven and avoids subjective judgment or personal bias.<br><br>
+        When you paste text, upload an article, or submit a URL, the chatbot delivers an instant verdict backed by numbers, explanations, and visuals. The final judgment combines strong statistical evidence with evaluations from powerful AI API models.
+      </p>
+    </div>
+    <div class="space-y-16">
+      <!-- 1 -->
+      <div class="stat-card bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl p-7 sm:p-9">
+        <h3 class="text-2xl font-semibold title-font mb-5 text-zinc-900 dark:text-zinc-100">1. API Model Integration</h3>
+        <div class="mb-6 text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          In addition to pure statistical analysis, the chatbot leverages the best available large language model API at the time of analysis (e.g. ChatGPT, Grok, Gemini — whichever offers the strongest performance and is currently available). These models provide supplementary natural language understanding, claim verification, contextual reasoning, and cross-checking against known reliable information.
+        </div>
+        <div class="text-purple-600 dark:text-purple-400 text-sm leading-relaxed font-medium">
+          The final verdict is produced by intelligently combining rigorous statistical signals with the advanced reasoning capabilities of state-of-the-art API models — delivering the most accurate and robust fake-news detection possible.
+        </div>
+        <div class="example-box text-zinc-700 dark:text-zinc-300">
+          <strong>Example:</strong> When statistical scores flag high risk, an API model (e.g. Grok) checks specific claims against credible sources and refines the overall conclusion.
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="stat-card bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl p-7 sm:p-9">
+        <h3 class="text-2xl font-semibold title-font mb-5 text-zinc-900 dark:text-zinc-100">2. Probability Score Analysis</h3>
+        <div class="mb-6 text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          Supervised machine learning models (Random Forest, Logistic Regression, etc.) trained on datasets like the Fake News Corpus (>100,000 labeled articles) calculate the probability an article is fake. Key features include linguistic markers, sentence complexity (Flesch-Kincaid), word importance (TF-IDF), and syntactic structure (part-of-speech ratios).
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-7">
+          <div class="bg-zinc-50 dark:bg-zinc-800/50 p-6 rounded-2xl border border-zinc-200 dark:border-zinc-700 text-center">
+            <div class="text-5xl font-bold title-font text-red-600">94.3%</div>
+            <div class="text-sm font-medium text-red-600 mt-2">Fake Probability</div>
+          </div>
+          <div class="bg-zinc-50 dark:bg-zinc-800/50 p-6 rounded-2xl border border-zinc-200 dark:border-zinc-700 text-center">
+            <div class="text-5xl font-bold title-font text-emerald-600">5.7%</div>
+            <div class="text-sm font-medium text-emerald-600 mt-2">Real Probability</div>
+          </div>
+        </div>
+        <div class="text-center mb-6">
+          <div class="inline-block px-6 py-2 bg-emerald-600/10 text-emerald-600 dark:bg-emerald-800/20 dark:text-emerald-400 rounded-2xl text-sm font-mono font-medium">
+            Confidence Score: 0.943 (cross-validation accuracy ~92%)
+          </div>
+        </div>
+        <div class="text-red-600 dark:text-red-400 text-sm leading-relaxed font-medium">
+          This article is 16.5× more likely to be fake — well above the 0.85 high-risk threshold (determined via ROC analysis).
+        </div>
+        <div class="example-box text-zinc-700 dark:text-zinc-300">
+          <strong>Example:</strong> Real (Reuters): "The economy grew by 2.3% last quarter." Fake: "Shocking economic collapse imminent!" (emotional trigger words raise fake probability).
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="stat-card bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl p-7 sm:p-9">
+        <h3 class="text-2xl font-semibold title-font mb-5 text-zinc-900 dark:text-zinc-100">3. Emotional Language Statistical Deviation</h3>
+        <div class="mb-6 text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          Fake news frequently relies on sensational, emotion-evoking language. The chatbot uses sentiment tools (VADER, TextBlob) to calculate the proportion of emotionally charged words/phrases and compares it to real-news distributions (e.g. New York Times archive: mean 12%, SD 5%).
+        </div>
+        <div class="mb-6">
+          <div class="flex justify-between text-sm mb-2 font-medium">
+            <span>Article emotional content ratio</span> <span class="text-orange-600">38%</span>
+          </div>
+          <div class="flex justify-between text-sm mb-3">
+            <span>Average in verified real news</span> <span class="text-emerald-600">12%</span>
+          </div>
+          <div class="h-5 bg-orange-100 dark:bg-orange-950/40 rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-orange-500 to-red-600 w-[38%] rounded-full"></div>
+          </div>
+        </div>
+        <div class="text-center mb-6">
+          <div class="text-4xl font-bold text-orange-600">+216%</div>
+          <div class="text-xs text-orange-500 font-mono mt-1">Deviation from expected mean (Z-score: 5.2)</div>
+        </div>
+        <div class="text-orange-600 dark:text-orange-400 text-sm leading-relaxed font-medium">
+          This level is >3 standard deviations above normal — very rare in authentic reporting (p < 0.001, ~2.1% of real articles per chi-squared test).
+        </div>
+        <div class="example-box text-zinc-700 dark:text-zinc-300">
+          <strong>Example:</strong> Real: "The bill passed with 52 votes." Fake: "Outrageous betrayal as corrupt politicians force disastrous bill!" (emotion words inflate score).
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="stat-card bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl p-7 sm:p-9">
+        <h3 class="text-2xl font-semibold title-font mb-5 text-zinc-900 dark:text-zinc-100">4. Pattern Similarity Score</h3>
+        <div class="mb-6 text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          The article is transformed into vectors (BERT / Word2Vec embeddings) and compared via cosine similarity to known fake (Kaggle Fake News Dataset) and real (Reuters) reference collections to detect stylistic and topical resemblance.
+        </div>
+        <div class="space-y-5 mb-7">
+          <div>
+            <div class="flex justify-between text-sm mb-1.5 font-medium">
+              <span class="text-red-600">Similarity to Fake News Dataset</span>
+              <span>92.4%</span>
+            </div>
+            <div class="h-3 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+              <div class="h-full bg-red-600 w-[92.4%] rounded-full"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm mb-1.5 font-medium">
+              <span class="text-emerald-600">Similarity to Real News Dataset</span>
+              <span>7.6%</span>
+            </div>
+            <div class="h-3 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden">
+              <div class="h-full bg-emerald-600 w-[7.6%] rounded-full"></div>
+            </div>
+          </div>
+        </div>
+        <div class="text-violet-600 dark:text-violet-400 text-sm leading-relaxed font-medium">
+          The article aligns 12× more closely with fake-news patterns (t-test p < 0.001).
+        </div>
+        <div class="example-box text-zinc-700 dark:text-zinc-300">
+          <strong>Example:</strong> Fake: repetitive exclamations, unsupported claims. Real: balanced sourcing, neutral tone.
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="stat-card bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl p-7 sm:p-9">
+        <h3 class="text-2xl font-semibold title-font mb-5 text-zinc-900 dark:text-zinc-100">5. Credibility Score</h3>
+        <div class="mb-6 text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          A composite 0–100 score is calculated using the formula:<br>
+          (Fake Probability × 0.4) + (1 – Normalized Emotional Deviation) × 0.2 + (Real Pattern Similarity) × 0.2 + (Normalized Distribution Z-Score) × 0.2<br>
+          Calibrated on >50,000 articles.
+        </div>
+        <div class="relative w-40 h-40 mx-auto mb-8">
+          <svg class="w-40 h-40 -rotate-90" viewBox="0 0 42 42">
+            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#27272a" stroke-width="7"/>
+            <circle cx="21" cy="21" r="15.915" fill="transparent" stroke="#eab308" stroke-width="7"
+                    stroke-dasharray="75 25" stroke-linecap="round"/>
+          </svg>
+          <div class="absolute inset-0 flex items-center justify-center flex-col">
+            <div class="text-5xl font-bold title-font">18</div>
+            <div class="text-sm mt-1 text-amber-400">/ 100</div>
+          </div>
+        </div>
+        <div class="text-center mb-6">
+          <div class="inline-block px-6 py-2 bg-red-600 text-white rounded-2xl text-sm font-mono font-medium">
+            EXTREME RISK
+          </div>
+        </div>
+        <div class="text-amber-600 dark:text-amber-400 text-sm leading-relaxed font-medium">
+          Score in bottom 8% percentile. Values < 30 consistently indicate high fake probability in benchmarks.
+        </div>
+        <div class="example-box text-zinc-700 dark:text-zinc-300">
+          <strong>Example:</strong> BBC-quality reporting → 85+. Viral hoax → 20 or lower.
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="stat-card bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl p-7 sm:p-9">
+        <h3 class="text-2xl font-semibold title-font mb-5 text-zinc-900 dark:text-zinc-100">6. Statistical Distribution Analysis</h3>
+        <div class="mb-6 text-zinc-700 dark:text-zinc-300 leading-relaxed">
+          Sentence length, vocabulary diversity (Shannon entropy), punctuation patterns, etc. are z-scored against real-news norms (e.g. GDELT dataset averages).
+        </div>
+        <div class="flex items-end gap-2 h-40 mb-8 justify-center">
+          <div class="w-10 bg-red-400/30 rounded-t" style="height:92%"></div>
+          <div class="w-10 bg-red-400/60 rounded-t" style="height:78%"></div>
+          <div class="w-10 bg-red-500 rounded-t relative">
+            <div class="absolute -top-6 left-1/2 -translate-x-1/2 text-red-500 text-3xl">⚠️</div>
+            <div style="height:95%"></div>
+          </div>
+          <div class="w-10 bg-red-400/60 rounded-t" style="height:65%"></div>
+          <div class="w-10 bg-red-400/30 rounded-t" style="height:48%"></div>
+        </div>
+        <div class="text-sky-600 dark:text-sky-400 text-sm leading-relaxed font-medium">
+          Current article deviates 2.9 SD from real-news mean. Such extreme deviation occurs in <1.9% of genuine articles (Kolmogorov-Smirnov test).
+        </div>
+        <div class="example-box text-zinc-700 dark:text-zinc-300">
+          <strong>Example:</strong> Real news → varied sentence lengths. Fake → short, dramatic, repetitive structures.
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="stat-card bg-gradient-to-br from-zinc-900 to-black text-white rounded-3xl p-8 md:p-12 shadow-2xl border border-zinc-800">
+        <h3 class="text-3xl font-semibold title-font mb-8 text-yellow-400">7. Final AI Statistical Classification Result</h3>
+        <div class="flex flex-col sm:flex-row items-center gap-10">
+          <div class="text-9xl opacity-90">📊</div>
+          <div>
+            <div class="text-6xl sm:text-7xl font-bold tracking-tight text-red-500">FAKE</div>
+            <div class="text-emerald-400 text-2xl mt-3">94.3% statistical confidence</div>
+            <div class="mt-10 space-y-3 text-base opacity-90">
+              <div>• Probability score: <span class="text-yellow-300 font-medium">94.3%</span></div>
+              <div>• Emotional deviation: <span class="text-yellow-300 font-medium">+216%</span></div>
+              <div>• Fake pattern similarity: <span class="text-yellow-300 font-medium">92.4%</span></div>
+              <div>• Credibility score: <span class="text-yellow-300 font-medium">18/100</span> – Extreme Risk</div>
+              <div>• Distribution deviation: <span class="text-yellow-300 font-medium">2.9 SD</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="example-box mt-6 text-white opacity-90">
+          <strong>Example:</strong> Verified CNN reporting → "REAL" @ ~92%. Known hoax → "FAKE" with similar metrics.
+        </div>
+      </div>
+      
+    </div>
+  </section>
+  
+</body>
+</html>
